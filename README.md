@@ -1,20 +1,25 @@
-# Machine Learning Portfolio: Classification & Regression
+# Machine Learning Portfolio
 
-A collection of end-to-end Machine Learning projects focused on predictive modeling, feature engineering, and data analysis using classical ML algorithms.
+Classification and regression projects built with Python and scikit-learn.
 
-## Projects Included
+| Project | Type | Notebook | Data file needed |
+|---|---|---|---|
+| Insurance premium prediction | Regression | [Insurance.ipynb](Insurance.ipynb) | `insurance.csv` |
+| Loan approval prediction | Classification | [Loan_prediction.ipynb](Loan_prediction.ipynb) | `Loan Data.csv` |
+| Kidney disease prediction | Classification | [Kidney_disease.ipynb](Kidney_disease.ipynb) | `kidney_disease.csv` |
+| Used car price estimation | Regression | [car_ML.ipynb](car_ML.ipynb) | `quikr_car.csv` |
+| Laptop price prediction | Regression | [laptop_ML.ipynb](laptop_ML.ipynb) | `laptop_data.csv` |
 
-* **Loan Prediction:** Classification model for financial risk assessment.
-* **Kidney Disease Prediction:** Predictive modeling for healthcare diagnostics.
-* **Car Price Estimator:** Regression model for market value analysis.
-* **Laptop Price Prediction:** Regression analysis for electronic device pricing.
-* **Insurance Premium Prediction:** Predictive modeling for healthcare insurance costs.
+## Run locally
+```bash
+git clone https://github.com/Smit0510/machine-learning-portfolio.git
+cd machine-learning-portfolio
+pip install -r requirements.txt
+jupyter notebook
+```
 
-## Tech Stack
-* **Languages:** Python
-* **Libraries:** Pandas, NumPy, Scikit-Learn, Matplotlib, Seaborn
-* **Tools:** Jupyter Notebook
+The datasets are not included. Place each CSV file in the project folder before running its notebook.
 
-## Technical Notes
-- **Notebooks:** All outputs have been cleared to ensure repository health and readability.
-- **Model Files:** Serialized models (.pkl) are excluded from this repository; training logic and model evaluation are fully documented in the respective notebooks.
+Notebook outputs and saved model files are not included in this repository.
+
+The kidney disease model is a learning project and must not be used for medical decisions.
